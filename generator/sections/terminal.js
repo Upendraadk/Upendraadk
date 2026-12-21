@@ -73,7 +73,7 @@ svg += `
 <text
 x="985"
 y="${y}"
-font-size="18"
+font-size="16"
 font-family="Consolas"
 fill="${color}"
 opacity="0">

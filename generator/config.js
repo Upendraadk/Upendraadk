@@ -47,10 +47,6 @@ export const CONFIG = {
       level: 82
     },
     {
-      name: "Flask",
-      level: 80
-    },
-    {
       name: "AI",
       level: 75
     }
@@ -81,7 +77,8 @@ export const CONFIG = {
     "",
 
     "$ education",
-    "Computer Engineering Student",
+    "Computer",
+    "Engineering Student",
 
     "",
 
@@ -91,7 +88,7 @@ export const CONFIG = {
     "",
 
     "$ looking_for",
-    "Frontend Internship",
+    "Internship",
 
     "",
 
